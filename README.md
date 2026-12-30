@@ -10,13 +10,12 @@
 
 I build AI systems and measure whether they actually work.
 
-- 🎓 Final-year B.Tech CSE (AI & Data Science), SASTRA University, class of 2027
-- 💼 Former AI Intern at Migri Technologies (Jan–Apr 2026), working on NLP pipelines
-- 🌱 Learning system design and LLM inference/serving
+- Former AI Intern at Migri Technologies (Jan–Apr 2026), working on NLP pipelines
+- Learning system design and LLM inference/serving
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 ### 🔍 [Argus](https://argus-tawny-ten.vercel.app/): Agentic Code Review
 Static analysis runs first, then an LLM reviews, then a critic filters the noise.
@@ -40,7 +39,7 @@ Plain-language versions of 50 popular research papers.
 
 ---
 
-## 🧪 More Builds
+## More Builds
 
 | Project | What it does |
 |---|---|
@@ -53,9 +52,9 @@ Plain-language versions of 50 popular research papers.
 ---
 
 ## 🏆 Highlights
-- ⚔️ **LeetCode** peak rating 1801 (top 7.8%), 600+ problems solved
-- 🧩 **Meta Hacker Cup 2025** Round 2 qualifier
-- 🎤 **ACE ML Cluster:** taught workshops on ML fundamentals (80+ attendees), prompt engineering (40+) and CNNs (30+)
+- **LeetCode** peak rating 1801 (top 7.8%), 600+ problems solved
+- **Meta Hacker Cup 2025** Round 2 qualifier
+- **ACE ML Cluster:** taught workshops on ML fundamentals (80+ attendees), prompt engineering (40+) and CNNs (30+)
 
 ---
 
