@@ -54,7 +54,6 @@ Plain-language versions of 50 popular research papers.
 ## 🏆 Highlights
 - **LeetCode** peak rating 1801 (top 7.8%), 600+ problems solved
 - **Meta Hacker Cup 2025** Round 2 qualifier
-- **ACE ML Cluster:** taught workshops on ML fundamentals (80+ attendees), prompt engineering (40+) and CNNs (30+)
 
 ---
 
